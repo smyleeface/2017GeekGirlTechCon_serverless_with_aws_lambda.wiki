@@ -1,1 +1,0 @@
-Create an IAM Policy for the Lambda function:
