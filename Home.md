@@ -1,3 +1,5 @@
+## Serverless with AWS Lambda Project
+
 Six steps to get your AWS Lambda infrastructure running!
 
 1. [Create an IAM Policy for the Lambda function](https://github.com/smyleeface/serverless_with_aws_lambda_GeekGirlTechCon/wiki/1-IAM-Policy)
