@@ -1,4 +1,4 @@
-**[Create a lambda function](https:/console.aws.amazon.com/lambda/home)**
+**[Create a lambda function](https://console.aws.amazon.com/lambda/home)**
 
 1. Make sure you are in `us-west-2` region (Oregon).<br>
 ![choose_region](https://user-images.githubusercontent.com/8292341/27116839-45d640b4-5088-11e7-8cd0-e6f4df145d01.png)
