@@ -16,4 +16,4 @@ Six steps to get your AWS Lambda infrastructure running!
 1. [Go to your S3 bucket and upload a file](https://github.com/smyleeface/serverless_with_aws_lambda_GeekGirlTechCon/wiki/6-Upload-to-S3)
 
 ### Diagram
-![project_pipeline](https://user-images.githubusercontent.com/8292341/27183848-f88bb542-5194-11e7-980c-34b38fff2fb2.png)
+![project_pipeline](https://user-images.githubusercontent.com/8292341/27249951-5516ac44-52d6-11e7-8615-b7e92d4e3061.png)
